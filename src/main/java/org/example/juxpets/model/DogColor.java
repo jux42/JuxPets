@@ -7,5 +7,5 @@ public enum DogColor {
     RED,
     BROWN,
     BICOLOR,
-    UNDEFINED;
+    UNDEFINED
 }
